@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Studio",
+  "description": "Modern software and product engineering agency building custom mobile apps, web platforms, and high-converting websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
