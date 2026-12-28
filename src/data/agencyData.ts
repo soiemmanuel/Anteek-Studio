@@ -1,3 +1,10 @@
+import heroStudioShowcase from '../assets/images/hero_studio_showcase_1798474187581.jpg';
+import studioTeamWorkspace from '../assets/images/studio_team_workspace_1798474190122.jpg';
+import caseMeridianMobile from '../assets/images/case_meridian_mobile_1798474188329.jpg';
+import caseNorthstarWeb from '../assets/images/case_northstar_web_1798474188847.jpg';
+import caseSolisEcommerce from '../assets/images/case_solis_ecommerce_1798474188683.jpg';
+import caseHarborApp from '../assets/images/case_harbor_app_1798474189018.jpg';
+
 export type ProjectCategory = 'all' | 'mobile' | 'web' | 'website';
 
 export interface ProjectMetric {
@@ -28,12 +35,12 @@ export interface CaseStudy {
 }
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_studio_showcase_1798474187581.jpg',
+  src: heroStudioShowcase,
   alt: 'Laptop and smartphone displaying minimalist web and mobile interfaces on a limestone desk in natural studio light',
 };
 
 export const STUDIO_IMAGE = {
-  src: '/src/assets/images/studio_team_workspace_1798474190122.jpg',
+  src: studioTeamWorkspace,
   alt: 'Engineers and designers collaborating inside Anteek Studio with tall steel windows and pale oak worktables',
 };
 
@@ -81,7 +88,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Meridian’s legacy hybrid app suffered from slow cold starts, cluttered navigation, and a 38% onboarding drop-off before first account funding.',
     solution:
       'We re-architected the client in React Native with an offline-first ledger cache, simplified verification from seven steps to three, and designed a calm typographic hierarchy focused on cash-flow trends.',
-    image: '/src/assets/images/case_meridian_mobile_1798474188329.jpg',
+    image: caseMeridianMobile,
     imageAlt: 'Smartphone on plaster plinth displaying Meridian mobile banking app balance and spending trends chart',
     imageAspect: '4:3',
     deliverables: [
@@ -114,7 +121,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Regional leads exported CSVs from three separate ERP tools every morning to spot delayed shipments and bottlenecked schedules.',
     solution:
       'We engineered a unified React and TypeScript web platform backed by streaming webhook ingestion, instant multi-filter tables, and role-based approval views.',
-    image: '/src/assets/images/case_northstar_web_1798474188847.jpg',
+    image: caseNorthstarWeb,
     imageAlt: 'Silver laptop on pale oak desk showing Northstar web application performance overview and project table',
     imageAspect: '4:3',
     deliverables: [
@@ -147,7 +154,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Lumina’s previous catalog theme loaded slowly on mobile, buried downloadable IES/CAD files, and converted under 1.1% of architect visits.',
     solution:
       'We built a headless storefront with instant collection filtering, spec-sheet downloads directly from product cards, and a streamlined sample checkout flow.',
-    image: '/src/assets/images/case_solis_ecommerce_1798474188683.jpg',
+    image: caseSolisEcommerce,
     imageAlt: 'Studio desktop monitor presenting Lumina architectural lighting minimalist product grid website',
     imageAspect: '4:3',
     deliverables: [
@@ -180,7 +187,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Phone-only booking drove high front-desk call volume and frequent missed consultations due to buried appointment reminders.',
     solution:
       'We shipped a synchronized iOS, Android, and clinic iPad check-in experience featuring instant slot picking, encrypted clinician messaging, and smart calendar nudges.',
-    image: '/src/assets/images/case_harbor_app_1798474189018.jpg',
+    image: caseHarborApp,
     imageAlt: 'Tablet and smartphone on travertine desk displaying Vitalize clinic calendar booking and patient care screens',
     imageAspect: '4:3',
     deliverables: [
